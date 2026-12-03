@@ -2,26 +2,8 @@
   "associacao": "Associação Espírita Reviver",
   "sala": "Sala 01",
   "nomeSala": "Sala do Evangelho",
-  "geradoEm": "2026-11-29T11:48:05.298Z",
+  "geradoEm": "2026-12-03T17:16:11.389Z",
   "palestras": [
-    {
-      "data": "2026-12-01",
-      "diaSemana": "terça-feira",
-      "numeroNoCiclo": 62,
-      "tema": "Cap. XV – Itens 6 a 10",
-      "temaEspecial": false,
-      "descricao": "Cap. XV (Fora da caridade não há salvação), itens 6 a 10: a necessidade da caridade segundo Paulo, as máximas \"Fora da Igreja\" e \"Fora da verdade não há salvação\" e a instrução dos Espíritos sobre a caridade como caminho de salvação.",
-      "palestrante": "Jessica",
-      "status": "sugerido",
-      "youtube": {
-        "titulo": "Fora da caridade não há salvação | Evangelho Segundo o Espiritismo, Cap. XV",
-        "descricao": "Por que a caridade, e não a crença, é o que realmente nos aproxima de Deus?\nPalestra com Jessica – 01/12/2026\n\nNo capítulo XV de O Evangelho Segundo o Espiritismo, \"Fora da caridade não há salvação\", Allan Kardec reúne nos itens 6 a 10 a lição do apóstolo Paulo sobre a necessidade da caridade: sem ela, nem a fé que transporta montanhas nem o conhecimento têm valor. Em seguida, compara as máximas \"Fora da Igreja não há salvação\" e \"Fora da verdade não há salvação\", que dividem as pessoas, com o princípio da caridade, que une todos sob a mesma lei de amor. Encerra com a instrução dos Espíritos mostrando que a caridade é o caminho aberto a qualquer pessoa, de qualquer religião. Uma palestra espírita sobre o coração do Espiritismo.\n\nPara refletir:\n• O que é a caridade de que fala Paulo, além da esmola?\n• Por que nenhuma crença pode se dizer dona da salvação?\n• Como viver a caridade nas pequenas atitudes do dia a dia?\n\nParticipe ao vivo: deixe sua pergunta ou comentário no chat.\n\n#Espiritismo #EvangelhoSegundoOEspiritismo #AllanKardec #PalestraEspírita #Caridade\n\n📅 Ao vivo toda terça-feira, às 20h.\n📍 Associação Espírita Reviver\nRua Nápoli, 1136S – Bairro Veneza, Lucas do Rio Verde – MT, 78455-000"
-      },
-      "facebook": {
-        "titulo": "O que realmente nos aproxima de Deus? 💙",
-        "descricao": "Já pensou que o amor ao próximo vale mais do que qualquer rótulo religioso?\n\nNesta palestra com Jessica, estudamos o capítulo XV de O Evangelho Segundo o Espiritismo: a lição de Paulo sobre a caridade e o princípio \"Fora da caridade não há salvação\", que une as pessoas em vez de separá-las.\n\nConte nos comentários de onde você está assistindo e compartilhe com quem precisa dessa mensagem.\n\n#Espiritismo #Caridade #EvangelhoSegundoOEspiritismo\n\n📅 Ao vivo toda terça-feira, às 20h.\n📍 Associação Espírita Reviver\nRua Nápoli, 1136S – Bairro Veneza, Lucas do Rio Verde – MT, 78455-000"
-      }
-    },
     {
       "data": "2026-12-08",
       "diaSemana": "terça-feira",
@@ -432,6 +414,18 @@
       "temaEspecial": false,
       "descricao": null,
       "palestrante": "Clicia",
+      "status": "sugerido",
+      "youtube": null,
+      "facebook": null
+    },
+    {
+      "data": "2027-06-01",
+      "diaSemana": "terça-feira",
+      "numeroNoCiclo": 12,
+      "tema": "Cap. II – Item 8",
+      "temaEspecial": false,
+      "descricao": null,
+      "palestrante": "Jessica",
       "status": "sugerido",
       "youtube": null,
       "facebook": null
